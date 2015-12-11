@@ -64,6 +64,6 @@ The web app in its current state is very early and very bare bones, due to the t
 
 The games information page currently only has the most basic of game events, which can be helpful, but more events would need to be present on the timeline for it to reach it's full potential. Also really important to future productivity is the ability to filter the games so the user only views games within a certain timeframe.
 
-In the future, the ability for administrators to upload the most current version of the game to the server will be available, so that the version the download page delivers is the most current and most exciting to layman users. Calming green is a real consideration for the future of the Download Button, to balance out the exciting header.
+In the future, the ability for administrators to upload the most current version of the game to the server will be available so that the version the download page delivers is the most current and most exciting to layman users. Calming green is a real consideration for the future of the Download Button in order to balance out the exciting header.
 
 The Deathmap page team is strongly considering replacing the cool blue background of the map with an actual true representation of the real map. The cutting edge technology that makes this possible is still in the making.
