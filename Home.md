@@ -58,6 +58,9 @@ Unreal Engine sends Json denoting the time and place of death each time a player
 }
 This is stored in the database. When a user opens up the Deathmap page, the page requests this information and does math to map the corresponding death locations from the game into the page's map-space. This cutting edge heatmap technology keeps designers informed and games fun.
 
+Ability Data Page:
+Our game is currently in development, and one of the features we're currently iterating on a lot is the 4 different abilities characters can have.  Players have the option to mix and match which abilities they have, lending to different play styles and strategies.  We wanted to gain information on what strategies people were leaning towards, as well as eventually support users creating presets so they can get into games faster.  Our solution to this is the Ability Data page!
+![](http://i68.tinypic.com/2j280vq.png)
 
 **Future Work:** 
 The web app in its current state is very early and very bare bones, due to the team developing it still learning how to use these technologies.
