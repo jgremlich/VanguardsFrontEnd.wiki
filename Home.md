@@ -4,7 +4,7 @@ Welcome to the VanguardsFrontEnd wiki!
 
 **Functionality:**. 
 
-**Database Schema:** 
+Games Information Page: 
 At the end of a game the Unreal Engine sends a json object to the MongoDB with the following schema:
 
 {
