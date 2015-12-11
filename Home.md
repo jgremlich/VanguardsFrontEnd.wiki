@@ -66,13 +66,13 @@ Our game is currently in development, and one of the features we're currently it
 
 At the beginning of every game, Unreal Engine sends the username, date, and ability choices of every player to the server.  Upon arrival, the server stores it in various forms, keeping track of combinations of abilities as well as single choices.  It also tracks how many times that combination or single ability has been picked, as well as the most recent time it was chosen.  The schema for this stored data is:
 {
-Username : {username}
-     AbilitySets : [
-                     {Ability1 : {ability1}, Ability2:{ability2}, Ability3:{ability3},Ability4:{ability4},TimesPicked:{num},LastPicked:{date}
-                ]
-     SingleAbilityPicks : [
-                             {Ability:{name},TimesPicked:{name},LastPicked:{date}}
-                         ]
+	Username : {username}
+	AbilitySets : [
+		{Ability1 : {ability1}, Ability2:{ability2}, Ability3:{ability3},Ability4:{ability4},TimesPicked:{num},LastPicked:{date}
+			]
+	SingleAbilityPicks : [
+		{Ability:{name},TimesPicked:{name},LastPicked:{date}}
+			]
 }
 **Future Work:** 
 The web app in its current state is very early and very bare bones, due to the team developing it still learning how to use these technologies.
