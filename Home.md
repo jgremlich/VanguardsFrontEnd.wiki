@@ -28,4 +28,4 @@ The front end app requests a list of game data objects, following the same schem
 **Future Work:** 
 The web app in its current state is very early and very bare bones, due to the team developing it still learning how to use these technologies.
 
-The games information page currently only has the most basic of game events, which can be helpful, but more events would need to be present on the timeline for it to reach it's full potential.
+The games information page currently only has the most basic of game events, which can be helpful, but more events would need to be present on the timeline for it to reach it's full potential. Also really important to future productivity is the ability to filter the games so the user only views games within a certain timeframe.
