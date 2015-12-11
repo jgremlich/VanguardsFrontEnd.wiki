@@ -1,8 +1,10 @@
-Welcome to the VanguardsFrontEnd wiki!
+!Welcome to the VanguardsFrontEnd wiki!
 
 **Description:** This JavaScript web app was built to support the game design team for BYU Animation's game project _Vanguards_. As players finish a game, the information about that game is sent to a database, and the front end web app polls that data to present it in a way that is helpful the designer. 
 
 **Functionality:**. 
+
+[](http://i68.tinypic.com/10nwb5f.png)
 
 Account Creation:
 An account is required in order to log in to the game and find the available matches. Accounts are created first online in a web browser. Usernames are unique. Once a user has been created using the front end (communicating to the back end API), when they try to log in to the game, they will enter their username and password and the game will send a call to the same back end API which will then validate or reject the credentials. The json schema for a user is as follows:
@@ -13,6 +15,7 @@ An account is required in order to log in to the game and find the available mat
     "role":role,
     "account_level":account_level,
 }
+
 
 
 Games Information Page: 
