@@ -75,6 +75,8 @@ At the beginning of every game, Unreal Engine sends the username, date, and abil
 			]
 }
 
+This feature is also the only feature to currently use authentication.  If you access the page without logging in, it will be empty.  If logged in you will see only your choices, unless you're an Admin and then you can see everyone's in formation.
+
 
 **Future Work:** 
 The web app in its current state is very early and very bare bones, due to the team developing it still learning how to use these technologies.
