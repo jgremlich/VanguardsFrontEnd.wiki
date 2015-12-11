@@ -41,6 +41,7 @@ The front end app requests a list of game data objects, following the same schem
 
 Download Page:
 The download page features exciting header text that encourages people to download the build of the game available on the server. The easy-to-use and ecstatically blue download button is a simple and user-friendly way to access the content that people want from the page.
+
 ![](http://i66.tinypic.com/rlxudx.png)
 
 Deathmap Page:
