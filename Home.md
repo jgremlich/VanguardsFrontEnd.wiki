@@ -39,7 +39,30 @@ At the end of a game the Unreal Engine sends a json object to the MongoDB with t
 The front end app requests a list of game data objects, following the same schema, and displays the games graphically, giving the game time, the winning team, and a small timeline of the major events of the game:
 ![](https://github.com/jgremlich/VanguardsFrontEnd/blob/master/docs/images/GamesListScreen.jpg)
 
+Download Page:
+The download page features exciting header text that encourages people to download the build of the game available on the server. The easy-to-use and ecstatically blue download button is a simple and user-friendly way to access the content that people want from the page.
+![](http://i66.tinypic.com/rlxudx.png)
+
+Deathmap Page:
+The Deathmap page is an exciting tool for the game designers on the project that helps in considerations with level design and knowing where the action happens. Modern game designers don't have the time or the resources to watch every playtest, and the Deathmap page has been designed with the modern game designer in mind. Let the server do the work and reap the benefits of real up-to-date data on the most exciting locations of the map.
+![](http://i64.tinypic.com/2dvswf6.png)
+
+Unreal Engine sends Json denoting the time and place of death each time a player dies with the following schema:
+{
+	"DeathInfo" :
+	{
+		"DeathTime" : {currentTime},
+		"DeathLocation" : {deathX,deathY}
+	}
+}
+This is stored in the database. When a user opens up the Deathmap page, the page requests this information and does math to map the corresponding death locations from the game into the page's map-space. This cutting edge heatmap technology keeps designers informed and games fun.
+
+
 **Future Work:** 
 The web app in its current state is very early and very bare bones, due to the team developing it still learning how to use these technologies.
 
 The games information page currently only has the most basic of game events, which can be helpful, but more events would need to be present on the timeline for it to reach it's full potential. Also really important to future productivity is the ability to filter the games so the user only views games within a certain timeframe.
+
+In the future, the ability for administrators to upload the most current version of the game to the server will be available, so that the version the download page delivers is the most current and most exciting to layman users. Calming green is a real consideration for the future of the Download Button, to balance out the exciting header.
+
+The Deathmap page team is strongly considering replacing the cool blue background of the map with an actual true representation of the real map. The cutting edge technology that makes this possible is still in the making.
