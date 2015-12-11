@@ -74,6 +74,8 @@ At the beginning of every game, Unreal Engine sends the username, date, and abil
 		{Ability:{name},TimesPicked:{name},LastPicked:{date}}
 			]
 }
+
+
 **Future Work:** 
 The web app in its current state is very early and very bare bones, due to the team developing it still learning how to use these technologies.
 
